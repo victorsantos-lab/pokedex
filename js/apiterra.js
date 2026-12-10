@@ -20,7 +20,7 @@ async function carregarCardsPorTipo(tipo) {
             // Copia o modelo do HTMLL
             const card = modelo.content.cloneNode(true);
 
-            // Preenche as informaçõess
+            // Preenche as informações
             card.querySelector(".nome").innerText =
                 "#" + pokemon.id + " " + pokemon.name;
 
