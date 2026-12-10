@@ -50,7 +50,7 @@ async function carregarCardsPorTipo(tipo) {
                 tipos.appendChild(span);
             }
 
-            // Adiciona a carta na páginaa
+            // Adiciona a carta na páginaaa
             cards.appendChild(card);
         }
 
